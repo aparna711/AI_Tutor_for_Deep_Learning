@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  ai-tutor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: deep-learning-ai-tutor
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./chroma_db:/app/chroma_db
+    restart: unless-stopped

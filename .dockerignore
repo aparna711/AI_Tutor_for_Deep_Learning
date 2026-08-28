@@ -1,0 +1,14 @@
+.git
+.gitignore
+myenv
+.env
+.streamlit/secrets.toml
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+Dockerfile
+docker-compose.yml
+README.md
+LICENSE
